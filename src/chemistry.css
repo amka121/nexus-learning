@@ -1,0 +1,130 @@
+.chemistry-page{max-width:1220px;padding-top:12px;padding-bottom:72px;color:var(--ink)}
+.chemistry-hero{position:relative;isolation:isolate;min-height:290px;overflow:hidden;display:flex;align-items:center;padding:35px 48px;margin:6px 0 25px;border:1px solid rgba(112,91,157,.15);border-radius:25px;background:radial-gradient(ellipse at 82% 55%,rgba(190,238,218,.56),transparent 30%),radial-gradient(ellipse at 62% 0%,rgba(231,213,255,.7),transparent 35%),linear-gradient(112deg,#f8f4ff 0%,#fff8ed 64%,#eef8f3 100%);box-shadow:0 18px 48px rgba(89,69,123,.1)}
+.chemistry-hero-copy{position:relative;z-index:2;max-width:580px}
+.chemistry-kicker,.chemistry-label{display:flex;align-items:center;gap:8px;color:#80709c;font-size:9px;font-weight:800;letter-spacing:1.55px}
+.chemistry-live-dot{width:7px;height:7px;border-radius:50%;background:#76b99c;box-shadow:0 0 0 4px rgba(118,185,156,.14)}
+.chemistry-hero h1{margin:16px 0 10px;color:#35304c;font:600 clamp(38px,5.6vw,63px)/1.04 "Space Grotesk",sans-serif;letter-spacing:-3px}
+.chemistry-hero h1 span{color:#7b62b4}
+.chemistry-hero-copy>p{max-width:490px;margin:0;color:#6b687d;font-size:12px;line-height:1.85}
+.chemistry-hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:19px}
+.chemistry-hero-tags span{display:flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid rgba(101,83,140,.12);border-radius:99px;background:rgba(255,255,255,.66);color:#5d5872;font-size:9px;font-weight:600}
+.chemistry-hero-tags svg{color:#8269b7}
+.chemistry-atom-art{position:absolute;z-index:1;right:9%;top:50%;width:195px;height:195px;transform:translateY(-50%)}
+.atom-core{position:absolute;z-index:2;top:50%;left:50%;display:grid;place-items:center;width:47px;height:47px;border:1px solid rgba(255,255,255,.8);border-radius:17px;background:linear-gradient(145deg,#d4c2fb,#a995df);box-shadow:0 8px 20px rgba(111,88,164,.22);color:white;font:600 19px "Space Grotesk";transform:translate(-50%,-50%) rotate(-12deg)}
+.atom-ring{position:absolute;top:50%;left:50%;width:160px;height:67px;border:1px solid rgba(121,98,177,.29);border-radius:50%;transform:translate(-50%,-50%) rotate(35deg)}
+.atom-ring-b{width:160px;height:67px;transform:translate(-50%,-50%) rotate(-35deg)}
+.atom-ring i{position:absolute;top:8px;right:18px;width:12px;height:12px;border:2px solid #fff;border-radius:50%;background:#91c9ac;box-shadow:0 0 12px rgba(106,179,143,.55)}
+.atom-ring-b i{top:auto;right:auto;bottom:7px;left:18px;background:#e6a1a8}
+.atom-spark{position:absolute;color:#8c76bc}
+.spark-a{top:21px;right:16px;font-size:23px}
+.spark-b{bottom:22px;left:4px;font-size:33px;color:#dfa17f}
+.spark-c{top:10px;left:22px;font-size:17px;color:#78ad92}
+.chemistry-orbit{position:absolute;width:420px;height:420px;border:1px solid rgba(133,110,183,.12);border-radius:50%;pointer-events:none}
+.orbit-one{right:-218px;top:-283px}
+.orbit-two{right:-177px;bottom:-353px;width:510px;height:510px}
+.chemistry-hero-note{position:absolute;right:24px;bottom:20px;display:flex;align-items:center;gap:7px;color:#7a718c;font-size:9px}
+.chemistry-hero-note svg{color:#8f79c4}
+.chemistry-workbench{display:grid;grid-template-columns:245px minmax(0,1fr);gap:17px;align-items:start}
+.chemistry-side{display:grid;gap:9px;padding:15px 0}
+.chemistry-side>.chemistry-label{padding:0 8px 4px}
+.chemistry-mode{display:flex;align-items:center;gap:10px;width:100%;padding:11px 9px;border:1px solid transparent;border-radius:12px;background:transparent;color:var(--ink);text-align:left;transition:background .18s,border .18s,transform .18s}
+.chemistry-mode:hover{transform:translateX(2px);background:var(--surface-2)}
+.chemistry-mode.active{border-color:rgba(128,101,181,.19);background:var(--surface);box-shadow:0 6px 17px rgba(73,57,102,.06)}
+.chemistry-mode>span:nth-child(2){display:grid;gap:4px;flex:1}
+.chemistry-mode b{font:600 11px "Space Grotesk"}
+.chemistry-mode small{color:var(--muted);font-size:9px}
+.chemistry-mode>svg{color:#a29cae}
+.chemistry-mode-icon{display:grid;place-items:center;flex:0 0 36px;height:36px;border-radius:11px}
+.card-icon{background:#eee7fa;color:#8269b7}
+.game-icon{background:#faeadf;color:#c77d59}
+.chemistry-side-card{margin-top:7px;padding:16px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(140deg,var(--surface),var(--surface-2));box-shadow:0 7px 22px rgba(73,57,102,.04)}
+.chemistry-side-illustration{display:grid;place-items:center;width:52px;height:52px;margin-bottom:12px;border:1px solid rgba(120,98,177,.16);border-radius:16px;background:linear-gradient(145deg,#fff,#eae0fa);color:#7761a5;font:600 18px "Space Grotesk";transform:rotate(-5deg)}
+.chemistry-side-illustration sub{font-size:10px}
+.chemistry-side-card>b{display:block;font:600 12px "Space Grotesk"}
+.chemistry-side-card>p{margin:6px 0 13px;color:var(--muted);font-size:9px;line-height:1.65}
+.chemistry-side-progress,.chemistry-game-progress{height:5px;overflow:hidden;border-radius:9px;background:var(--surface-3)}
+.chemistry-side-progress span,.chemistry-game-progress span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#a991df,#83b99e);transition:width .25s}
+.chemistry-side-card>small{display:block;margin-top:8px;color:var(--muted);font-size:8px}
+.chemistry-side-foot{display:flex;gap:8px;align-items:flex-start;padding:11px 8px;color:var(--muted);font:italic 10px/1.65 Georgia,serif}
+.chemistry-side-foot>span{color:#9e83d2}
+.chemistry-main-panel{min-width:0;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:0 14px 36px rgba(73,57,102,.07)}
+.chemistry-panel-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
+.chemistry-panel-heading h2{margin:6px 0 4px;font:600 21px "Space Grotesk";letter-spacing:-.4px}
+.chemistry-panel-heading p{margin:0;color:var(--muted);font-size:10px;line-height:1.6}
+.chemistry-panel-heading .chemistry-label{font-size:8px}
+.chemistry-shuffle{display:flex;align-items:center;gap:6px;flex-shrink:0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);color:var(--muted);font-size:9px}
+.chemistry-category-tabs{display:flex;gap:6px;overflow-x:auto;margin:18px 0 12px;padding:2px 0 3px}
+.chemistry-category-tabs button{padding:7px 11px;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--muted);font-size:9px}
+.chemistry-category-tabs button.active{border-color:#d8c8f2;background:#f0eafa;color:#685391}
+.chemistry-flashcard{perspective:1000px}
+.chemistry-card-face{position:relative;display:flex;flex-direction:column;justify-content:space-between;width:100%;min-height:265px;padding:19px 21px;border:1px solid rgba(124,100,174,.19);border-radius:15px;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.83),transparent 27%),linear-gradient(130deg,#f6f1ff,#fff9f0 70%,#edf7f0);color:#35304c;text-align:left;transition:transform .35s,background .25s}
+.chemistry-card-face:hover{background:linear-gradient(130deg,#f0e9fb,#fff8eb 70%,#e8f5ed)}
+.chemistry-card-top{display:flex;justify-content:space-between;align-items:center;color:#817a91;font-size:9px}
+.chemistry-card-top i{margin:0 5px;color:#b1aabc;font-style:normal}
+.chemistry-card-category{padding:6px 9px;border-radius:99px;background:rgba(133,109,183,.1);color:#715b9c;font-size:8px;font-weight:700;letter-spacing:.5px}
+.chemistry-card-content{display:grid;gap:12px;max-width:530px;margin:auto 0;padding:20px 4px}
+.chemistry-card-content>small{color:#8b77b0;font-size:8px;font-weight:800;letter-spacing:1.5px}
+.chemistry-card-content>b{font:600 clamp(19px,2.7vw,27px)/1.4 "Space Grotesk";letter-spacing:-.5px}
+.chemistry-card-content>small:not(:first-child){color:#676478;font-size:11px;font-weight:400;line-height:1.8;letter-spacing:0}
+.chemistry-flip-hint{display:flex;justify-content:center;align-items:center;gap:7px;color:#827b91;font-size:9px}
+.chemistry-card-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}
+.chemistry-card-controls>button{display:flex;align-items:center;gap:6px;padding:8px 9px;border-radius:8px;background:transparent;color:var(--muted);font-size:9px}
+.chemistry-card-controls>.chemistry-next{background:#7560a4;color:white}
+.chemistry-card-dots{display:flex;justify-content:center;gap:5px;overflow:hidden}
+.chemistry-card-dots button{width:6px;height:6px;flex:0 0 6px;padding:0;border-radius:50%;background:#d9d4df}
+.chemistry-card-dots button[aria-current="step"]{width:18px;flex-basis:18px;border-radius:99px;background:#9079bf}
+.chemistry-game-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 12px}
+.chemistry-game-stats>div{display:grid;grid-template-columns:16px 1fr;gap:4px 7px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}
+.chemistry-game-stats svg{grid-row:span 2;color:#8a72b9}
+.chemistry-game-stats span{color:var(--muted);font-size:7px;font-weight:800;letter-spacing:.7px}
+.chemistry-game-stats b{font:600 15px "Space Grotesk"}
+.chemistry-game-stats b small{font-size:9px}
+.chemistry-game-stats .time-warning{color:#d87873;animation:chemistry-pulse .7s ease-in-out infinite alternate}
+@keyframes chemistry-pulse{to{opacity:.55}}
+.chemistry-game-progress{margin-bottom:17px}
+.chemistry-game-intro,.chemistry-game-finish{display:grid;justify-items:center;min-height:314px;align-content:center;padding:20px;text-align:center}
+.chemistry-game-emoji,.chemistry-finish-icon{display:grid;place-items:center;width:55px;height:55px;margin-bottom:14px;border:1px solid rgba(134,111,184,.18);border-radius:18px;background:linear-gradient(145deg,#f1e9ff,#fdf5e8);color:#7a64a7;font-size:29px}
+.chemistry-game-intro>.chemistry-label,.chemistry-game-finish>.chemistry-label{justify-content:center}
+.chemistry-game-intro h3,.chemistry-game-finish h3{margin:9px 0 6px;font:600 20px "Space Grotesk"}
+.chemistry-game-intro p,.chemistry-game-finish p{max-width:390px;margin:0 0 17px;color:var(--muted);font-size:10px;line-height:1.7}
+.chemistry-start-button{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:10px;background:#7560a4;color:white;font-size:10px;font-weight:700;box-shadow:0 6px 15px rgba(117,96,164,.2);transition:transform .16s,background .16s}
+.chemistry-start-button:hover{transform:translateY(-1px);background:#65508e}
+.chemistry-game-finish>div{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chemistry-quiet-button{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--muted);font-size:9px}
+.chemistry-question-area{min-height:314px;padding:13px 3px}
+.chemistry-question-count{display:flex;align-items:center;gap:5px;color:#8b77b0;font-size:8px;font-weight:800;letter-spacing:1px}
+.chemistry-question-count i{color:#bbb3c5;font-style:normal}
+.chemistry-question-area h3{margin:11px 0 14px;font:600 19px/1.45 "Space Grotesk"}
+.chemistry-answer-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chemistry-answer-grid button{display:flex;align-items:center;gap:9px;min-height:43px;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:10px;text-align:left;transition:border .16s,background .16s}
+.chemistry-answer-grid button:hover:not(:disabled){border-color:#b9a6de;background:var(--surface-2)}
+.chemistry-answer-grid button>span{display:grid;place-items:center;width:23px;height:23px;flex:0 0 23px;border-radius:7px;background:var(--surface-2);color:#78639e;font-size:9px;font-weight:700}
+.chemistry-answer-grid button>svg{margin-left:auto;color:#448762}
+.chemistry-answer-grid button.correct{border-color:#8ec4a0;background:#eaf6ed}
+.chemistry-answer-grid button.incorrect{border-color:#e4a6a4;background:#fff0ee}
+.chemistry-feedback{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-top:11px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}
+.chemistry-feedback>b{font-size:10px}
+.chemistry-feedback>span{grid-column:1;color:var(--muted);font-size:9px;line-height:1.55}
+.chemistry-feedback>button{grid-column:2;grid-row:1/3;display:flex;align-items:center;gap:4px;align-self:center;color:#715b9c;font-size:9px}
+.chemistry-feedback.correct>b{color:#397552}
+.chemistry-feedback.incorrect>b{color:#b86762}
+.chemistry-panel-footer{display:flex;justify-content:space-between;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted-2);font-size:8px}
+.chemistry-panel-footer>span:first-child{display:flex;align-items:center;gap:7px}
+.chemistry-panel-footer .chemistry-live-dot{width:6px;height:6px}
+.theme-dark .chemistry-hero{border-color:rgba(184,167,229,.13);background:radial-gradient(ellipse at 82% 55%,rgba(77,139,112,.2),transparent 30%),radial-gradient(ellipse at 62% 0%,rgba(112,84,159,.22),transparent 35%),linear-gradient(112deg,#17172b,#1a1b29 64%,#152420)}
+.theme-dark .chemistry-hero h1{color:#f4f1fb}
+.theme-dark .chemistry-hero h1 span{color:#c1a8ff}
+.theme-dark .chemistry-hero-copy>p,.theme-dark .chemistry-hero-note{color:#b2adc3}
+.theme-dark .chemistry-hero-tags span{border-color:rgba(255,255,255,.1);background:rgba(18,20,33,.55);color:#d3cee1}
+.theme-dark .chemistry-card-face{border-color:rgba(180,157,220,.2);background:radial-gradient(circle at 85% 20%,rgba(119,103,158,.15),transparent 27%),linear-gradient(130deg,#211c30,#23202a 70%,#182822);color:#f4f1fb}
+.theme-dark .chemistry-card-face:hover{background:linear-gradient(130deg,#292139,#2b2530 70%,#1d3029)}
+.theme-dark .chemistry-card-content>small:not(:first-child){color:#bcb6ca}
+.theme-dark .chemistry-side-illustration{border-color:rgba(180,157,220,.17);background:linear-gradient(145deg,#292238,#222d2a);color:#cfbaff}
+.theme-dark .chemistry-category-tabs button.active{border-color:#69558e;background:#382e4c;color:#e3d8fa}
+.theme-dark .chemistry-answer-grid button.correct{border-color:#518267;background:#1d382b}
+.theme-dark .chemistry-answer-grid button.incorrect{border-color:#8c5759;background:#3a2528}
+.theme-dark .chemistry-feedback.correct>b{color:#8bd2a0}
+.theme-dark .chemistry-feedback.incorrect>b{color:#f09c93}
+@media(max-width:850px){.chemistry-workbench{grid-template-columns:1fr}.chemistry-side{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0 0 5px}.chemistry-side>.chemistry-label{grid-column:1/-1}.chemistry-side-card,.chemistry-side-foot{display:none}.chemistry-mode{padding:9px}.chemistry-hero{padding:31px 32px}.chemistry-atom-art{right:5%;transform:translateY(-50%) scale(.83)}}
+@media(max-width:570px){.chemistry-page{padding-top:2px}.chemistry-hero{min-height:290px;padding:27px 22px 54px;margin-bottom:17px}.chemistry-hero h1{max-width:280px;font-size:43px;letter-spacing:-2px}.chemistry-hero-copy{max-width:100%}.chemistry-hero-copy>p{max-width:310px;font-size:11px}.chemistry-atom-art{right:-33px;top:24px;transform:scale(.62);transform-origin:top right;opacity:.72}.chemistry-hero-note{right:14px;bottom:13px;font-size:8px}.chemistry-hero-tags{gap:5px;margin-top:13px}.chemistry-hero-tags span{padding:7px 8px;font-size:8px}.chemistry-side{grid-template-columns:1fr 1fr}.chemistry-mode{gap:7px;padding:8px 6px}.chemistry-mode-icon{flex-basis:30px;height:30px}.chemistry-mode b{font-size:10px}.chemistry-mode small{font-size:8px}.chemistry-mode>svg{width:13px}.chemistry-main-panel{padding:15px}.chemistry-panel-heading h2{font-size:18px}.chemistry-panel-heading p{max-width:250px;font-size:9px}.chemistry-shuffle{padding:7px;font-size:8px}.chemistry-card-face{min-height:245px;padding:15px}.chemistry-card-controls>button{font-size:8px}.chemistry-card-dots{max-width:92px}.chemistry-game-stats{gap:5px}.chemistry-game-stats>div{gap:4px;padding:8px 6px}.chemistry-game-stats span{font-size:6px;letter-spacing:.3px}.chemistry-game-stats b{font-size:13px}.chemistry-answer-grid{grid-template-columns:1fr}.chemistry-question-area h3{font-size:17px}.chemistry-question-area,.chemistry-game-intro,.chemistry-game-finish{min-height:340px}.chemistry-feedback{grid-template-columns:1fr}.chemistry-feedback>button{grid-column:1;grid-row:auto;justify-self:end}.chemistry-panel-footer{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.chemistry-page *,.chemistry-page *:before,.chemistry-page *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}

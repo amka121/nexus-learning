@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#42BDEB" />
+    <meta name="description" content="Learn smart, explore more, and achieve more with NEXUS — your free learning companion." />
+    <title>NEXUS — Learn. Explore. Create. Play.</title>
+    <link rel="icon" type="image/jpeg" href="/nexus-logo.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      .nexus-boot{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:12px;background:#fff9f0;color:#34324a;font-family:"DM Sans",sans-serif}
+      .nexus-boot img{width:min(220px,58vw);aspect-ratio:2.85;object-fit:cover;object-position:center 40%;border-radius:14px;background:#292d2e;animation:nexus-boot-float 2.4s ease-in-out infinite}
+      .nexus-boot b{font:700 14px "Space Grotesk",sans-serif;letter-spacing:1.5px}
+      .nexus-boot span{color:#615f72;font-size:11px}
+      @keyframes nexus-boot-float{50%{transform:translateY(-5px)}}
+      @media(prefers-reduced-motion:reduce){.nexus-boot img{animation:none}}
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="nexus-boot" role="status" aria-live="polite"><img src="/nexus-logo.jpeg" alt="" /><b>NEXUS</b><span>Learn. Explore. Create. Play.</span></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
